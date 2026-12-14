@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mersiha.S | AI & Data Science Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e5e7eb;
+            line-height: 1.7;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            border-bottom: 1px solid #263449;
+            position: sticky;
+            top: 0;
+            background: #0b1120;
+            z-index: 10;
+        }
+
+        .logo {
+            color: #67e8f9;
+            font-size: 21px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #e5e7eb;
+            text-decoration: none;
+            margin-left: 18px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #67e8f9;
+        }
+
+        .hero {
+            min-height: 440px;
+            padding: 100px 10%;
+            display: flex;
+            align-items: center;
+            background: radial-gradient(circle at 85% 30%, #164e63 0, #0b1120 45%);
+        }
+
+        .hero-content {
+            max-width: 750px;
+        }
+
+        .tag {
+            color: #67e8f9;
+            letter-spacing: 3px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: clamp(38px, 6vw, 62px);
+            line-height: 1.2;
+            margin: 18px 0;
+            color: white;
+        }
+
+        .highlight {
+            color: #67e8f9;
+        }
+
+        .hero p {
+            max-width: 600px;
+            color: #cbd5e1;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #67e8f9;
+            color: #0b1120;
+            text-decoration: none;
+            padding: 11px 20px;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 65px 10%;
+            scroll-margin-top: 75px;
+        }
+
+        .section-label {
+            color: #67e8f9;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 12px;
+        }
+
+        h2 {
+            font-size: 30px;
+            color: white;
+            margin: 8px 0 20px;
+        }
+
+        .about-text {
+            max-width: 800px;
+            color: #cbd5e1;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 22px;
+        }
+
+        .skill {
+            border: 1px solid #345064;
+            background: #111c2e;
+            padding: 10px 17px;
+            border-radius: 6px;
+            color: #a5f3fc;
+        }
+
+        .project-card {
+            max-width: 850px;
+            background: #111c2e;
+            border: 1px solid #294255;
+            border-radius: 12px;
+            padding: 28px;
+            margin-top: 22px;
+        }
+
+        .project-number {
+            color: #67e8f9;
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+
+        .project-card h3 {
+            color: white;
+            font-size: 23px;
+            margin: 12px 0;
+        }
+
+        .project-card p {
+            color: #cbd5e1;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+            margin-top: 20px;
+        }
+
+        .project-tags span {
+            background: #203548;
+            color: #a5f3fc;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+
+        .contact-box {
+            max-width: 700px;
+            background: #111c2e;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 3px solid #67e8f9;
+        }
+
+        .contact-box a {
+            color: #67e8f9;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            text-align: center;
+            border-top: 1px solid #263449;
+            padding: 22px;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                padding: 16px 5%;
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+
+            nav a {
+                margin-left: 8px;
+            }
+
+            .hero {
+                padding: 75px 7%;
+            }
+
+            section {
+                padding: 48px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">MERSIHA.S</div>
+        <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="tag">MY PERSONAL PORTFOLIO</div>
+
+            <h1>
+                Welcome! I am<br>
+                <span class="highlight">Mersiha.S</span>
+            </h1>
+
+            <p>
+                BSc Artificial Intelligence and Data Science Student
+            </p>
+
+            <a class="button" href="#projects">Explore My Work ↗</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="section-label">A little about me</div>
+        <h2>About Me</h2>
+
+        <p class="about-text">
+            I am a first-year BSc Artificial Intelligence and Data
+            Science student interested in programming, machine learning,
+            and building useful digital solutions. I enjoy learning
+            new technologies and applying my knowledge to practical projects.
+        </p>
+    </section>
+
+    <section id="skills">
+        <div class="section-label">What I'm learning</div>
+        <h2>My Skills</h2>
+
+        <div class="skills">
+            <span class="skill">C Programming</span>
+            <span class="skill">Python</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">Artificial Intelligence</span>
+            <span class="skill">Data Science</span>
+            <span class="skill">YOLOv8</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="section-label">Things I've worked on</div>
+        <h2>Featured Project</h2>
+
+        <div class="project-card">
+            <div class="project-number">PROJECT 01 / DEEP LEARNING</div>
+
+            <h3>YOLOv8 Blood Cell Detection and Classification</h3>
+
+            <p>
+                A deep learning project using the YOLOv8 object
+                detection model to identify and classify blood cells
+                in images. The project focuses on detecting Red Blood
+                Cells (RBC), White Blood Cells (WBC), and Platelets.
+            </p>
+
+            <div class="project-tags">
+                <span>YOLOv8</span>
+                <span>Deep Learning</span>
+                <span>Computer Vision</span>
+                <span>Python</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-label">Let's connect</div>
+        <h2>Contact Me</h2>
+
+        <div class="contact-box">
+            <p>
+                I'd be happy to connect about technology,
+                learning, and projects.
+            </p>
+
+            <p style="margin-top: 15px;">
+                Email:
+                <a href="mailto:mersihashanavas88@gmail.com">
+                    mersihashanavas88@gmail.com
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Mersiha.S | Personal Portfolio
+    </footer>
+
+</body>
+</html>
